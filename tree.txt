@@ -1,0 +1,51 @@
+.
+├── Makefile
+├── README.md
+├── api
+│   ├── package.json
+│   ├── src
+│   │   ├── app.ts
+│   │   ├── core
+│   │   │   ├── config
+│   │   │   │   └── config.ts
+│   │   │   ├── controller
+│   │   │   │   └── abstract-crud.controller.ts
+│   │   │   ├── middlewares
+│   │   │   │   ├── authentication.ts
+│   │   │   │   ├── authorization.ts
+│   │   │   │   ├── error.ts
+│   │   │   │   └── validation.ts
+│   │   │   ├── repository
+│   │   │   │   ├── abstract-crud.repository.ts
+│   │   │   │   └── connection.ts
+│   │   │   ├── service
+│   │   │   │   └── abstract-crud.service.ts
+│   │   │   ├── types
+│   │   │   │   ├── base.types.ts
+│   │   │   │   ├── query.types.ts
+│   │   │   │   └── response.types.ts
+│   │   │   └── utils
+│   │   │       ├── AppError.ts
+│   │   │       ├── asyncHandler.ts
+│   │   │       ├── helpers.ts
+│   │   │       ├── logger.ts
+│   │   │       └── response.utils.ts
+│   │   ├── modules
+│   │   │   ├── categorias
+│   │   │   ├── fabricantes
+│   │   │   ├── perfis
+│   │   │   ├── usuarios
+│   │   │   │   ├── usuarios.controller.ts
+│   │   │   │   ├── usuarios.repository.ts
+│   │   │   │   ├── usuarios.route.ts
+│   │   │   │   ├── usuarios.service.ts
+│   │   │   │   └── usuarios.types.ts
+│   │   │   └── veiculos
+│   │   ├── routes
+│   │   │   ├── index.ts
+│   │   │   └── route.type.ts
+│   │   └── server.ts
+│   └── tsconfig.json
+├── mysql
+│   ├── init.sql
+│   └── seed.sql
